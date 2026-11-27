@@ -2,26 +2,266 @@
 @tailwind components;
 @tailwind utilities;
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/* ==========================================================================
+   DARK THEME (Default): Warm Espresso Leather, Tailored Ivory & Amber Glow
+   ========================================================================== */
+:root,
+html.dark {
+  --background: #1a120e;
+  --foreground: #eceae7;
+
+  --luxury-950: 26 18 14;
+  --luxury-900: 36 26 21;
+  --luxury-850: 46 34 28;
+  --luxury-800: 58 42 35;
+  --luxury-700: 66 48 40;
+  --luxury-600: 92 74 70;
+  --luxury-500: 121 102 96;
+  --luxury-muted: 197 186 176;
+  --luxury-light: 236 234 231;
+
+  --gold-50: 254 251 244;
+  --gold-100: 253 243 222;
+  --gold-200: 253 227 176;
+  --gold-300: 253 217 141;
+  --gold-400: 230 174 82;
+  --gold-500: 214 151 63;
+  --gold-600: 179 114 49;
+  --gold-700: 140 87 35;
+  --gold-800: 107 65 27;
+  --gold-900: 79 47 20;
+  --gold-950: 46 26 10;
+
+  --champagne-light: 236 234 231;
+  --champagne: 218 213 206;
+  --champagne-dark: 181 166 151;
+
+  --espresso-light: 92 74 70;
+  --espresso: 66 48 40;
+  --espresso-dark: 46 39 33;
+
+  --tilak: 196 59 43;
+  --tilak-dark: 150 41 29;
+
+  --photo-scrim: 26 18 14;
+  --photo-eyebrow: 253 217 141;
+  --photo-title: 236 234 231;
+  --photo-sub: 197 186 176;
+
+  --bg-gold-gradient: linear-gradient(135deg, #eceae7 0%, #fdd98d 45%, #b37231 100%);
+  --bg-gold-shimmer: linear-gradient(90deg, transparent, rgba(253, 217, 141, 0.22), transparent);
+  --bg-radial-gold: radial-gradient(ellipse 75% 60% at 72% 28%, rgba(253, 217, 141, 0.16) 0%, rgba(179, 114, 49, 0.12) 38%, rgba(66, 48, 40, 0.18) 68%, transparent 100%);
+  --bg-dark-gradient: linear-gradient(180deg, #241a15 0%, #1a120e 100%);
+
+  --shadow-gold-subtle: 0 0 22px -5px rgba(230, 174, 82, 0.25);
+  --shadow-gold-hover: 0 0 32px -3px rgba(253, 217, 141, 0.38);
+  --shadow-luxury-card: 0 16px 38px -12px rgba(18, 12, 9, 0.82), 0 0 1px 1px rgba(218, 213, 206, 0.16);
+
+  --scrollbar-track: #241a15;
+  --scrollbar-thumb: #423028;
+  --scrollbar-thumb-border: rgba(253, 217, 141, 0.22);
+  --scrollbar-thumb-hover: #e6ae52;
+
+  --glass-bg: linear-gradient(145deg, rgba(66, 48, 40, 0.62) 0%, rgba(38, 27, 22, 0.84) 100%);
+  --glass-border: rgba(218, 213, 206, 0.16);
+  --glass-shadow: none;
+  --glass-bg-hover: linear-gradient(145deg, rgba(82, 60, 51, 0.78) 0%, rgba(48, 34, 28, 0.92) 100%);
+  --glass-border-hover: rgba(253, 217, 141, 0.45);
+  --glass-shadow-hover: 0 14px 34px -10px rgba(18, 12, 9, 0.8), 0 0 28px -5px rgba(230, 174, 82, 0.24);
+
+  --text-gradient-main: linear-gradient(135deg, #eceae7 0%, #fdd98d 48%, #c9883a 100%);
+  --text-gradient-light: linear-gradient(135deg, #eceae7 18%, #dad5ce 58%, #e6ae52 100%);
+  --border-glow-color: rgba(230, 174, 82, 0.32);
+  --border-glow-shadow: 0 0 18px -3px rgba(230, 174, 82, 0.18);
+  --noise-dot: rgba(253, 217, 141, 0.05);
+  --footer-bg: radial-gradient(ellipse 80% 50% at 50% 0%, rgba(230, 174, 82, 0.08) 0%, transparent 62%), linear-gradient(180deg, #0d0806 0%, #070403 100%);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* ==========================================================================
+   LIGHT THEME: Crisp White (#fefefe), Vermilion Orange (#cc3f1c) & Ink Black (#040404)
+   ========================================================================== */
+html.light {
+  --background: #ffffff;
+  --foreground: #040404;
+
+  --luxury-950: 255 255 255;
+  --luxury-900: 248 247 245;
+  --luxury-850: 242 240 237;
+  --luxury-800: 229 229 229;
+  --luxury-700: 212 210 208;
+  --luxury-600: 118 114 110;
+  --luxury-500: 88 84 80;
+  --luxury-muted: 64 61 58;
+  --luxury-light: 4 4 4;
+
+  --gold-50: 255 246 243;
+  --gold-100: 253 235 230;
+  --gold-200: 158 43 16;
+  --gold-300: 191 55 22;
+  --gold-400: 204 63 28;
+  --gold-500: 184 52 20;
+  --gold-600: 154 41 14;
+  --gold-700: 128 33 11;
+  --gold-800: 98 25 9;
+  --gold-900: 72 18 7;
+  --gold-950: 42 10 4;
+
+  --champagne-light: 4 4 4;
+  --champagne: 20 20 20;
+  --champagne-dark: 82 82 82;
+
+  --espresso-light: 235 233 230;
+  --espresso: 243 242 240;
+  --espresso-dark: 224 222 219;
+
+  --tilak: 204 63 28;
+  --tilak-dark: 158 43 16;
+
+  --photo-scrim: 4 4 4;
+  --photo-eyebrow: 255 153 118;
+  --photo-title: 255 255 255;
+  --photo-sub: 229 229 229;
+
+  --bg-gold-gradient: linear-gradient(135deg, #040404 0%, #cc3f1c 55%, #e45229 100%);
+  --bg-gold-shimmer: linear-gradient(90deg, transparent, rgba(204, 63, 28, 0.14), transparent);
+  --bg-radial-gold: radial-gradient(ellipse 75% 60% at 72% 28%, rgba(204, 63, 28, 0.08) 0%, rgba(4, 4, 4, 0.03) 44%, transparent 74%);
+  --bg-dark-gradient: linear-gradient(180deg, #f8f7f5 0%, #ffffff 100%);
+
+  --shadow-gold-subtle: 0 8px 22px -6px rgba(204, 63, 28, 0.24);
+  --shadow-gold-hover: 0 12px 28px -6px rgba(204, 63, 28, 0.36);
+  --shadow-luxury-card: 0 14px 32px -12px rgba(4, 4, 4, 0.14), 0 0 1px 1px rgba(4, 4, 4, 0.08);
+
+  --scrollbar-track: #f4f3f1;
+  --scrollbar-thumb: #c8c5c1;
+  --scrollbar-thumb-border: rgba(4, 4, 4, 0.12);
+  --scrollbar-thumb-hover: #cc3f1c;
+
+  --glass-bg: linear-gradient(145deg, rgba(255, 255, 255, 0.98) 0%, rgba(248, 247, 245, 0.96) 100%);
+  --glass-border: rgba(4, 4, 4, 0.10);
+  --glass-shadow: 0 10px 28px -12px rgba(4, 4, 4, 0.08), 0 1px 3px rgba(4, 4, 4, 0.04);
+  --glass-bg-hover: #ffffff;
+  --glass-border-hover: rgba(204, 63, 28, 0.45);
+  --glass-shadow-hover: 0 16px 36px -12px rgba(4, 4, 4, 0.14), 0 0 24px -6px rgba(204, 63, 28, 0.22);
+
+  --text-gradient-main: linear-gradient(135deg, #040404 0%, #cc3f1c 54%, #e5532b 100%);
+  --text-gradient-light: linear-gradient(135deg, #040404 20%, #2a2a2a 58%, #cc3f1c 100%);
+  --border-glow-color: rgba(204, 63, 28, 0.35);
+  --border-glow-shadow: 0 6px 20px -4px rgba(204, 63, 28, 0.16);
+  --noise-dot: rgba(4, 4, 4, 0.05);
+  --footer-bg: radial-gradient(ellipse 80% 50% at 50% 0%, rgba(204, 63, 28, 0.06) 0%, transparent 62%), linear-gradient(180deg, #ffffff 0%, #f5f3f0 100%);
+}
+
+/* Distinct grounded architectural footer styling across Dark & Light themes */
+.site-footer {
+  background: var(--footer-bg);
+}
+
+html.dark .site-footer {
+  --luxury-900: 34 24 19;
+  --luxury-850: 46 33 27;
+  --luxury-800: 62 45 37;
+}
+
+html.light .site-footer {
+  --luxury-900: 255 255 255;
+  --luxury-850: 247 245 242;
+  --luxury-800: 226 223 219;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 84px;
+  color-scheme: dark;
 }
 
 body {
   color: var(--foreground);
   background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  overflow-x: clip;
+  transition: background-color 0.25s ease, color 0.25s ease;
 }
 
-@layer utilities {
-  .text-balance {
-    text-wrap: balance;
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-marquee {
+    animation: none !important;
+  }
+}
+
+/* Custom Theme-Aware Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--scrollbar-track);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-thumb);
+  border-radius: 4px;
+  border: 1px solid var(--scrollbar-thumb-border);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--scrollbar-thumb-hover);
+}
+
+/* Glassmorphism & Theme Border Helpers */
+.glass-panel {
+  background: var(--glass-bg);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-shadow);
+}
+
+.glass-panel-hover {
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-panel-hover:hover {
+  background: var(--glass-bg-hover);
+  border-color: var(--glass-border-hover);
+  box-shadow: var(--glass-shadow-hover);
+  transform: translateY(-2px);
+}
+
+/* Primary Accent Text Gradients */
+.text-gold-gradient {
+  background: var(--text-gradient-main);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-gold-light {
+  background: var(--text-gradient-light);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Glow Borders */
+.border-gold-glow {
+  border: 1px solid var(--border-glow-color);
+  box-shadow: var(--border-glow-shadow);
+}
+
+/* Noise overlay */
+.bg-noise {
+  background-image: radial-gradient(var(--noise-dot) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* Print styles for executive profile sheet */
+@media print {
+  body {
+    background: white !important;
+    color: black !important;
+  }
+  .no-print {
+    display: none !important;
   }
 }
